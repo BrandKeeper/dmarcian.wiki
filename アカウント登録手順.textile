@@ -2,11 +2,20 @@
 
 ## 利用開始手順
 1. 弊社で指定いただいたメールアドレスを登録完了後、partner-support@dmarcian.comからアカウントアクティベーションのメールが届きます。
+![スクリーンショット 2023-03-01 160439 (小)](https://user-images.githubusercontent.com/102941051/222071240-628d80cf-f82e-431c-9d08-7441eaca28e5.png)
 2. メールに記載されているURLへアクセスしてください。
-![スクリーンショット 2023-03-01 160439 (中)](https://user-images.githubusercontent.com/102941051/222070652-de5355fe-bee3-4580-930a-9bfa565d4199.png)
 3. URLへアクセスするとDmarcianのダッシュボードへの登録画面が表示されます。
+![スクリーンショット 2023-03-01 161907 (小)](https://user-images.githubusercontent.com/102941051/222071309-4bdb90c8-dc6d-4266-bfe2-385eab284e89.png)
 4. パスワードを設定して、プライバシーポリシーや利用規約等をご確認上一つ目のチェックボックスをOnにしてRgisterボタンを押します。
-![スクリーンショット 2023-03-01 160439 (中)](https://user-images.githubusercontent.com/102941051/222070652-de5355fe-bee3-4580-930a-9bfa565d4199.png)
+5. Setup Wizardのページが表示され、DNSに設定するDMARC TXTレコードの値と名前が表示されます。
+![スクリーンショット 2023-03-01 163626](https://user-images.githubusercontent.com/102941051/222074311-b66aaf02-3ee6-4e64-9134-8fe555fbefd9.png)
+
+表示されたruaの値に弊社のバックアップ用メールアドレス（support@brandkeeper.jp）を追加してください。
+修正後の値
+> v=DMARC1; p=none; rua=mailto:svlkc9wh@ag.jp.dmarcian.com,mailto:support@brandkeeper.jp;
+
+
+
 ## 利用規約等
 * [プライバシーポリシー](https://dmarcian.com/privacy-policy/?_ga=2.27996284.1551614087.1677644376-1471642882.1674977668)
 * [利用規約](https://dmarcian.com/terms-of-service/?_ga=2.27996284.1551614087.1677644376-1471642882.1674977668)
