@@ -33,3 +33,9 @@ Advanced Filtersビューを有効にすると、次のような拡張セクシ�
 | **SPF Mail From** | SPFを通すために使用されたドメイン。このフィールドは、Envelope-From、bounce domain、Return-Pathとも呼ばれる|
 | **DMARC Policy Applied** | メール受信者がメッセージに適用した DMARC ポリシー（ある場合）|
 
+
+## Email通数
+
+## DMARCデータ
+
+## 
