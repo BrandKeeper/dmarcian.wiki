@@ -15,7 +15,7 @@ Detail Viewer は DMARC の導入作業を支援する強力なデータフィ�
 | **Timeframe** | 結果を確認したい日付を入力する
 | **Compliance** | **All Results**: 準拠・非準拠のデータをすべて表示する <br>**Show impact of policy**：DMARCポリシーの影響を受けるメッセージを表示する<br>**Show non-compliant email**：DMARCに失敗したメッセージを表示する<br>**Show compliant email**：DMARCに合格したメッセージを表示する|
 
-Advanced Filters ビューを有効にすると、次のような拡張セクションが表示されます。
+Advanced Filters （高度なフィルター） ビューを有効にすると、次のような拡張セクションが表示されます。
 ![DV-filters-collapsed-1024x257](https://user-images.githubusercontent.com/102941051/222098533-8f6d1ff6-3f33-442e-b09b-dd5e6e53c25d.png)
 
 Advanced Filters により、時間の節約と、より複雑なDMARCプロジェクトに必要なデータ探索の両方の手段を提供します。
@@ -23,34 +23,35 @@ Advanced Filters により、時間の節約と、より複雑なDMARCプロジ�
 Advanced Filters には以下の項目があります。
 | 項目 | 説明 |
 | ---- | ---- |
-| **Source** | 管理またはトラブルシューティングのために、お客様に代わって送信するソースの精選されたリストを切り分けます|
+| **Source** | 管理またはトラブルシューティングのため、あらかじめ定義されている送信プロバイダーをプルダウンから選択してリストを切り分ける|
 | **SPF Alignment** | 特定のメールストリームがSPFによってDMARCのコンプライアンス要件を満たしているかどうかの結果|
 | **DKIM Alignment** | 特定のメールストリームがDKIMによってDMARCのコンプライアンス要件を満たしているかどうかの結果|
 | **PTR/Server Name** | メッセージを送信したIPアドレスのサーバー名（例：IPアドレスのDNS PTR検索結果）|
-| **SPF Raw Result** | 受信者が行ったSPFチェックの結果(例：SPFは成功したか/失敗したか/その他)|
-| **DKIM Raw Result** | 受信者が行った生のDKIMチェック結果(例：DKIMは合格か不合格かその他か)|
-| **Country** | サーバーが設置されていると思われる国名。|
-| **SPF Mail From** | SPFを通すために使用されたドメイン。このフィールドは、Envelope-From、bounce domain、Return-Pathとも呼ばれる|
-| **DMARC Policy Applied** | メール受信者がメッセージに適用した DMARC ポリシー（ある場合）|
+| **SPF Raw Result** | 受信者によって実行されたSPFチェックの結果(例：SPFは成功したか/失敗したか/その他)|
+| **DKIM Raw Result** | 受信者によって実行されたDKIMチェック結果(例：DKIMは合格か不合格かその他か)|
+| **Country** | サーバーが設置されていると推定される国名|
+| **SPF Mail From** | SPFを通過させるために使用されたドメイン。このフィールドは、Envelope-From、bounce domain、Return-Pathとも呼ばれる|
+| **DMARC Policy Applied** | メール受信者が適用した DMARC ポリシー（データが存在する場合）|
 
 
-## Email通数
+## Email Volume（メール通数）
 ![Detail-Viewer-middle-section](https://user-images.githubusercontent.com/102941051/222113578-727c1b0d-cdc4-427c-8b7c-dbf286b306b5.png)
-詳細ビューアの中段には、「カテゴリ別メール量」が表示されます。ここでは、お客様のメール量と、それらがどのカテゴリに分類されるかを簡単に確認することができます。メール数とは、お客様のドメインから送信されたメールの数です。画像にマウスオーバーすることで、詳細情報を抽出することができます。
+Detail Viewer の中段には、カテゴリ別の電子メール ボリュームが表示されます。ここでは、メール通数とそれらがどのカテゴリに分類されるかを簡単に確認することができます。Email Volume とは、お客様のドメインから送信されたメール通数です。画像にマウスオーバーすることで、詳細情報を抽出することができます。
 
-## DMARCデータ
+## DMARC Data
 ![Detail-Viewer-bottom-section](https://user-images.githubusercontent.com/102941051/222114169-7237eda9-a302-432e-b8e2-e52d84d90f3e.png)
-詳細ビューアの下部には、ソースごとにグループ化されたDMARCデータが表示されます。
+Detail Viewer の下部には、ソースごとにグループ化された DMARCデータが表示されます。
 
-詳細ビューアのこのセクションには、4つのナビゲーションタブがあり、dmarcianがDMARCデータを分類する4つのハイレベルなカテゴリが表示されます。4つのカテゴリは次のとおりです。
+このセクションには4つのナビゲーションタブがあり、DMARCデータを分類する4つのハイレベルなカテゴリが表示されます。4つのカテゴリは次の通りです。
 
-**DMARC Capable**
+**DMARC Capable（準拠の送信元）**
 
-DMARC準拠の電子メールを送信できる電子メールの送信元です。dmarcianツールで表示される場合、DMARC対応ソースには、ソースに関連する電子メールの現在のDMARCコンプライアンスレベルを示す統計が表示されることがよくあります。例えば、25%のDMARCコンプライアンス率は、このソースの25%がDMARCを通過していることを意味します。
+DMARCに準拠したメールを送信することが可能と判定されているメール送信元です。[dmarcian tools](https://dmarcian.com/dmarc-tools/)で表示する場合、DMARC 対応のソースには、ソースに関連付けられた電子メールの現在の DMARC 準拠レベルを示す統計が付随することがよくあります。たとえば、25% の DMARC 準拠率は、このソースの 25% が DMARC を通過していることを意味します。
 
-**Non-compliant Sources**
+**Non-compliant Sources（非準拠の送信元）**
 
-DMARC準拠のメールを送信することができないメール送信元です。非準拠の送信元」に表示されるサービスを利用している場合は、「DMARC準拠のメールを代理送信する方法」を参照してください。
+DMARC準拠のメールを送信することができないメール送信元です。「Non Compliant Sources」に表示されるサービスを利用している場合は、「DMARC準拠のメールを代理送信する方法」を参照してください。<br>
+https://dmarcian.com/how-to-send-dmarc-compliant-email-on-behalf-of-others/
 
 **Forwarders**
 
