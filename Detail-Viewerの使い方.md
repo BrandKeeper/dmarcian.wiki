@@ -78,4 +78,4 @@ DMARCを理解し、導入いただくためのお手伝いをさせていただ
 
 
 ### 出典元
-(Detail Viewer Overview)[Detail Viewer Overview]
+[Detail Viewer Overview](https://dmarcian.com/detail-viewer-overview/)
