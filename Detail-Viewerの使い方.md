@@ -73,5 +73,5 @@ Reporter（レポーター）列の“Reporter” をクリックすると、ポ
 
 Detail Viewerに表示されるデータは、現在のDMARC準拠レベル、ギャップ、メールフローで使用される基礎となるSPFとDKIMの値を表しています。“[alignment]（アライメント）(https://dmarcian.com/alignment/)”という用語と、メッセージがどのようにして DMARC 準拠の状態を達成するかをしっかりと理解しておく必要があります。最初はデータの解釈が難しいように思えるかもしれませんが、各列の意味を理解し、フィルタリングの練習を習得すれば、すぐに理解できるようになります。
 
-DMARCを理解し、導入いただくためのお手伝いをさせていただきますので、Detail Viewerについてご不明な点がありましたら、ご連絡ください。
-https://brandkeeper.jp/contact/
+DMARCを理解し、導入いただくためのお手伝いをさせていただきます。<br>Detail Viewerについてご不明な点がありましたら当社までご連絡ください。<br>
+[BrandKeeper お問い合わせフォーム](https://brandkeeper.jp/contact/)
