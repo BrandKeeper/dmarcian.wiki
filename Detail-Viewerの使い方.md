@@ -75,3 +75,7 @@ Detail Viewerに表示されるデータは、現在のDMARC準拠レベル、�
 
 DMARCを理解し、導入いただくためのお手伝いをさせていただきます。<br>Detail Viewerについてご不明な点がありましたら当社までご連絡ください。<br>
 [BrandKeeper お問い合わせフォーム](https://brandkeeper.jp/contact/)
+
+
+### 出典元
+[Detail Viewer Overview](Detail Viewer Overview)
