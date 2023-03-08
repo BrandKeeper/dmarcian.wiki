@@ -1,26 +1,26 @@
-## Detail Viewerとは？
-詳細ビューアーは、さまざまな方法で DMARC データを探索し、電子メール ソースを DMARC に準拠させる方法を通知できる包括的なデータ検出ツールです。
+## Detail Viewer （詳細ビューアー）とは？
+Detail Viewerは、DMARCデータを様々な方法で探索し、メールソースをDMARCに準拠させるための方法をお知らせする、包括的なデータ発見ツールです。
 
-## データフィルタリング
-アプリケーションで最も頻繁に使用される要素の 1 つである詳細ビューアーは、DMARC の展開作業を支援する強力なデータ フィルタリング リソースであり、時間とリソースを節約します。次のフィルタリング オプションを使用すると、成功、認証のギャップ、送信パターンなどを特定する能力が向上します。
+## Data Filtering （データフィルタリング）
+Detail Viewer は DMARC の導入作業を支援する強力なデータフィルタリングリソースであり、時間とリソースを節約することができるアプリケーションの最も頻繁に使用される要素の1つです。以下のフィルタリングオプションを使用すると、成功例、認証のギャップ、送信パターンなどを特定する能力が高まります。
 ![DV-filters-collapsed-1024x257](https://user-images.githubusercontent.com/102941051/222097162-2bf71fdc-5df0-4f0d-b7f6-25e5f3607f72.png)
 
 基本的なフィルタリングの検索パラメータでは、次のような選択肢が表示されます。
 
 | 項目 | 説明 |
 | ---- | ---- |
-| **Domain**| ドメインで検索 |
-| **Reporters** | レポート送信元を検索する
-| **IP/CIDR** | IPアドレスまたはCIDRによる検索
-| **Timeframe** | 結果を表示したい日付を入力します
-| **Compliance** | **All Results**: 準拠・非準拠のデータをすべて表示 <br>**Show impact of policy**：DMARCポリシーの影響を受けるメッセージを表示します。<br>**Show non-compliant email**：DMARCに失敗したメッセージを表示します。<br>**Show compliant email**：DMARCに合格したメッセージを表示します。|
+| **Domain**| 特定のドメインで検索する |
+| **Reporters** | どのソースからレポートが送信されているかを検索する
+| **IP/CIDR** | IPアドレスまたはCIDRによる検索する
+| **Timeframe** | 結果を確認したい日付を入力する
+| **Compliance** | **All Results**: 準拠・非準拠のデータをすべて表示する <br>**Show impact of policy**：DMARCポリシーの影響を受けるメッセージを表示する<br>**Show non-compliant email**：DMARCに失敗したメッセージを表示する<br>**Show compliant email**：DMARCに合格したメッセージを表示する|
 
-Advanced Filtersビューを有効にすると、次のような拡張セクションが表示されます。
+Advanced Filters ビューを有効にすると、次のような拡張セクションが表示されます。
 ![DV-filters-collapsed-1024x257](https://user-images.githubusercontent.com/102941051/222098533-8f6d1ff6-3f33-442e-b09b-dd5e6e53c25d.png)
 
-高度なフィルターにより、時間の節約と、より複雑なDMARCプロジェクトに必要なデータ探索の両方の手段を提供します。
+Advanced Filters により、時間の節約と、より複雑なDMARCプロジェクトに必要なデータ探索の両方の手段を提供します。
 
-アドバンストフィルターには以下の項目があります。
+Advanced Filters には以下の項目があります。
 | 項目 | 説明 |
 | ---- | ---- |
 | **Source** | 管理またはトラブルシューティングのために、お客様に代わって送信するソースの精選されたリストを切り分けます|
