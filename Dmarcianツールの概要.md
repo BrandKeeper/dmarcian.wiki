@@ -10,20 +10,21 @@ dmarcianのプラットフォームはDMARCデータをリアルタイムで収�
 ## DMARC レコードの公開
 dmarcianのプラットフォームを利用する最善の方法は、DMARCレコードをdmarcianのアカウントに向けることです。これにより、DMARCレポートが直接dmarcianアカウントに届き、その傾向を観察したり、新しい脅威が発生したときに警告を受けたりすることができるようになります。ドメイン用のXMLレポートをすでにお持ちの場合は、必要に応じてアカウントにアップロードすることができます。
 
-また、dmarcianではDMARCレコードを生成するためのツールがあります。すでに公開している場合は、適切にフォーマットされているかを確認できます。 まだ公開していない場合は、次の手順に従ってください。
+また、dmarcianでは[DMARCレコードを生成するためのツール](https://dmarcian.com/dmarc-record-wizard/)を用意しています。すでに公開している場合は、適切に[フォーマット](https://dmarcian.com/dmarc-inspector/)されているかを確認できます。 まだ公開していない場合は、この[手順](https://dmarcian.com/how-to-publish-a-dmarc-record/)に従ってください。
 
-DMARCのデータは24時間サイクルで生成されるため、数日後には十分なデータが収集され、意味のあるレポートの生成が開始されます。 DMARCレコードを公開してから 48時間以上経過してもデータが表示されない場合は、次のアドバイスを参考にしてください。
+DMARCのデータは24時間サイクルで生成されるため、数日後には十分なデータが収集され、意味のあるレポートの生成が開始されます。 DMARCレコードを公開してから 48時間以上経過してもデータが表示されない場合は、この[アドバイス](https://dmarcian.com/no-xml-reports/)を参考にしてください。
 
 DMARC は DKIM と SPF に基づいて構築されているため、これらのいずれかをまだ展開していない場合は、役立つ[ツール](https://dmarcian.com/dmarc-tools/)がdmarcianにあります。
 
 もっと詳しく知る：
 
-DMARC の使用を開始する
-DMARC レポートの違い: RUA と RUF
-SPF とは: Sender Policy Framework と、メールにとって重要な理由
-DKIMとは何ですか? DomainKeys 識別メール
+* [DMARC の使用を開始する](https://dmarcian.com/getting-started-with-dmarc/)
+* [DMARC レポートの違い: RUA と RUF](https://dmarcian.com/rua-vs-ruf/)
+* [SPF とは: Sender Policy Framework と、メールにとって重要な理由](https://dmarcian.com/what-is-spf/)
+* [DKIMとは何ですか? DomainKeys 識別メール](https://dmarcian.com/what-is-dkim/)
 
 ## dmarcian の DMARC 管理プラットフォーム
+
 dmarcian ドメインの概要
 情報がアカウントに流入すると、ドメインがインターネット上でどのように使用されているかが視覚的に表示されます。 ドメインの概要にアクセスして、ドメインの状態を評価できます。 そこから、DMARC、SPF、DKIM の状態を表示し、ドメインの量を判断できます。
 
