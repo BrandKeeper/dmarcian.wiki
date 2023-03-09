@@ -26,7 +26,7 @@ DMARC は DKIM と SPF に基づいて構築されているため、これらの
 ## DmarcianのDMARC 管理プラットフォーム
 ![DomainOverview_Overall_090321-top-1024x331](https://user-images.githubusercontent.com/102941051/223911564-bfea8e2e-3503-40f2-a78c-d1d138f6aa54.png)
 
-情報がアカウントに流入すると、ドメインがインターネット上でどのように使用されているかが視覚的に表示されます。 ドメインの概要にアクセスして、ドメインの状態を評価できます。 そこから、DMARC、SPF、DKIM の状態を表示し、ドメインの量を判断できます。
+情報がアカウントに流入すると、ドメインがインターネット上でどのように使用されているかが視覚的に表示されます。 [ドメインの概要](https://github.com/BrandKeeper/dmarcian/wiki/%E3%83%89%E3%83%A1%E3%82%A4%E3%83%B3%E3%81%AE%E6%A6%82%E8%A6%81)にアクセスして、ドメインの状態を評価できます。 そこから、DMARC、SPF、DKIM の状態を表示し、ドメインの量を判断できます。
 
 ![DomainOverview_Overall_090321-bottom-1024x474](https://user-images.githubusercontent.com/102941051/223916971-81215ff7-a9db-4b12-88cd-ec7165687916.png)
 
