@@ -26,11 +26,11 @@ DMARC は DKIM と SPF に基づいて構築されているため、これらの
 ## DmarcianのDMARC 管理プラットフォーム
 ![DomainOverview_Overall_090321-top-1024x331](https://user-images.githubusercontent.com/102941051/223911564-bfea8e2e-3503-40f2-a78c-d1d138f6aa54.png)
 
-情報がアカウントに流入すると、ドメインがインターネット上でどのように使用されているかが視覚的に表示されます。 [ドメインの概要](https://github.com/BrandKeeper/dmarcian/wiki/%E3%83%89%E3%83%A1%E3%82%A4%E3%83%B3%E3%81%AE%E6%A6%82%E8%A6%81)にアクセスして、ドメインの状態を評価できます。 そこから、DMARC、SPF、DKIM の状態を表示し、ドメインの量を判断できます。
+情報がアカウントに流入すると、ドメインがインターネット上でどのように使用されているかが視覚的に表示されます。 [ドメインの概要](https://github.com/BrandKeeper/dmarcian/wiki/%E3%83%89%E3%83%A1%E3%82%A4%E3%83%B3%E3%81%AE%E6%A6%82%E8%A6%81)にアクセスして、ドメインの状態を評価できます。 そこから、DMARC、SPF、DKIM の状態を表示し、ドメインのボリュームを判断できます。
 
 ![DomainOverview_Overall_090321-bottom-1024x474](https://user-images.githubusercontent.com/102941051/223916971-81215ff7-a9db-4b12-88cd-ec7165687916.png)
 
-dmarcianのソース ビューアーは、メール ドメインを使用しているメール ソースのクラス最高の可視性を提供します。 DMARC で電子メール ドメインを保護する前に、電子メールのすべてのソースを構成して、DMARC 準拠の電子メールを送信するように調整する必要があります。 当社のソース ビューアーは、メールの送信元とコンプライアンス レベルに関する洞察を提供します。 各ソースの SPF および DKIM のパーセンテージをクリックすると、DMARC に準拠するようにそのソースを構成する方法の詳細が表示されます。
+dmarcianのSource Viewerは、あなたのメールドメインを使用しているメールソースをクラス最高の形で可視化します。DMARCでメールドメインを保護する前に、メールのすべての送信元がDMARCに準拠したメールを送信するように設定され、整列されている必要があります。dmarcianのSource Viewerはメールの送信元とそのコンプライアンスレベルを確認することができます。各送信元のSPFとDKIMのパーセンテージをクリックすると、その送信元をDMARCに準拠するように設定する方法についての詳細が表示されます。
 ![SourceViewer_2021-09-03-1024x300](https://user-images.githubusercontent.com/102941051/223917850-b3a8a9ac-0a38-45d8-b22b-ce8bff47038a.png)
 
 
@@ -42,7 +42,7 @@ DMARC Manager ナビゲーション タブからもリンクされている詳�
 ![DetailViewer_090321-1024x407](https://user-images.githubusercontent.com/102941051/223917913-bc3899f1-c758-489b-9b4d-0921b4233dc1.png)
 
 
-これは始まりにすぎません。 私たちのプラットフォームは機能が豊富で、それを直接体験する最良の方法です。
+これは始まりにすぎません。dmarcianのプラットフォームは機能が豊富で、それを直接体験する最良の方法です。
 
 ### 出典元
 [Getting started with dmarcian](https://dmarcian.com/getting-started-with-dmarcian/)
