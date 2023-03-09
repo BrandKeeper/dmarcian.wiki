@@ -34,11 +34,11 @@ dmarcianのSource Viewerは、あなたのメールドメインを使用して�
 ![SourceViewer_2021-09-03-1024x300](https://user-images.githubusercontent.com/102941051/223917850-b3a8a9ac-0a38-45d8-b22b-ce8bff47038a.png)
 
 
-DMARC Manager ナビゲーション タブからもリンクされている詳細ビューアを使用すると、指定された粒度でさまざまな方法で DMARC データを探索できます。 ページの上半分には、データのタイムラインと、日付セレクター、ドメインおよびデータ プロバイダー ピッカーなどの検索パラメーター、および潜在的な DMARC ポリシーに基づいてさまざまな結果を明らかにするフィルターが表示されます。
+DMARC Manager ナビゲーション タブからもリンクされている[Detail Viewer](https://github.com/BrandKeeper/dmarcian/wiki/Detail-Viewer%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)を使用すると、指定した粒度でDMARCデータをさまざまな方法で調べることができます。ページの上半分には、データのタイムラインが表示され、日付セレクタ、ドメインおよびデータプロバイダピッカなどの検索パラメータ、および潜在的なDMARCポリシーに基づいて異なる結果を明らかにするフィルタが表示されます。
 ![DetailViewer_Search_090321-1024x175](https://user-images.githubusercontent.com/102941051/223917890-d9660375-8efe-4d86-9496-be9344e650bf.jpg)
 
 
-以下に示す詳細ビューアの下半分には、DMARC 対応、非準拠、転送、脅威/不明の 4 つの高レベル タブにグループ化されたデータが表示されます (このデータの分類方法の詳細については、こちらを参照してください)。 各タブには、インフラストラクチャのグループと DMARC コンプライアンスの詳細が表示され、展開して各メッセージ フローの詳細を表示できます。 このデータは、ドメインを使用している電子メール ストリームが電子メール受信者によってどのように認識されているかを明らかにします。
+Detail Viewerの下半分には、4つのハイレベルなタブに分類されたデータが表示されます（下図）。「DMARC Capable（準拠の送信元）」「Non-compliant Sources（非準拠の送信元）」「Forwarders（転送の送信元）」「Threat/Unknown（脅威/未知の送信元）」です（データの分類方法については、[こちら](https://dmarcian.com/how-does-dmarcian-identify-sourcesforwardingthreat/)をご覧ください）。各タブには、インフラストラクチャのグループと DMARC コンプライアンスの詳細が表示され、展開して各メッセージフローの詳細を表示できます。 このデータは、あなたのドメインを使用しているメールストリームがメール受信者にどのように認識されているかを明らかにします。
 ![DetailViewer_090321-1024x407](https://user-images.githubusercontent.com/102941051/223917913-bc3899f1-c758-489b-9b4d-0921b4233dc1.png)
 
 
