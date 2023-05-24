@@ -9,4 +9,6 @@
 ### *  [5. Source Viewerの概要](https://github.com/BrandKeeper/dmarcian/wiki/5.-Source-Viewer%E3%81%AE%E6%A6%82%E8%A6%81)
 ### *  [6. DMARC Alignmentの概要](https://github.com/BrandKeeper/dmarcian/wiki/6.-DMARC-Alignment%E3%81%AE%E6%A6%82%E8%A6%81)
 ### *  [7. Detail Viewerからダウンロード可能なCSVファイルの項目](https://github.com/BrandKeeper/dmarcian/wiki/7.-Detail-Viewer%E3%81%8B%E3%82%89%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89%E5%8F%AF%E8%83%BD%E3%81%AACSV%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%AE%E9%A0%85%E7%9B%AE)
+### *  [8. RUFレポート送信プロバイダー一覧](https://github.com/BrandKeeper/dmarcian/wiki/8.-RUF%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88%E9%80%81%E4%BF%A1%E3%83%97%E3%83%AD%E3%83%90%E3%82%A4%E3%83%80%E3%83%BC%E4%B8%80%E8%A6%A7)
+### *  [9. 特殊なメール自動転送例](https://github.com/BrandKeeper/dmarcian/wiki/9.-%E7%89%B9%E6%AE%8A%E3%81%AA%E3%83%A1%E3%83%BC%E3%83%AB%E8%87%AA%E5%8B%95%E8%BB%A2%E9%80%81%E4%BE%8B)
 
